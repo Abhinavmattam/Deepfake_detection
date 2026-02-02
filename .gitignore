@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local / temp
+.agent/
+
+# Ignore TensorFlow SavedModel directory (VERY IMPORTANT)
+models/swin_checkpoint/
+
+# Git LFS handles these
+# (do NOT ignore them)
+# *.pth
+# *.h5
